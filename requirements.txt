@@ -1,0 +1,10 @@
+# Research pipeline: part1_data_and_models.py, part2_analysis.py, part3_paper.py
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+joblib
+matplotlib
+seaborn
+requests

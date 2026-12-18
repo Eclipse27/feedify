@@ -145,6 +145,7 @@ NGO clustering: K-Means picks **k = 6** (best silhouette 0.360).
 ### Research pipeline
 
 ```bash
+pip install -r requirements.txt
 python part1_data_and_models.py   # data, features, models  → periRoute/data, periRoute/models
 python part2_analysis.py          # allocation, routing, fairness → periRoute/results
 python part3_paper.py             # paper draft → periRoute/paper/paper_draft.md
@@ -155,7 +156,7 @@ python part3_paper.py             # paper draft → periRoute/paper/paper_draft.
 ```bash
 # backend (needs SUPABASE_URL and SUPABASE_ANON_KEY in the environment)
 cd backend
-pip install fastapi uvicorn supabase joblib numpy scikit-learn
+pip install -r requirements.txt
 uvicorn main:app --reload
 
 # frontend (needs VITE_API_URL, VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY in frontend/.env)

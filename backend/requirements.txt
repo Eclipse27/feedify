@@ -1,0 +1,10 @@
+# FastAPI backend (needs SUPABASE_URL and SUPABASE_ANON_KEY in the environment)
+fastapi
+uvicorn
+pydantic
+supabase
+python-dotenv
+joblib
+numpy
+scikit-learn
+xgboost
