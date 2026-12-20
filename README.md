@@ -191,6 +191,6 @@ Built by **Rajat Pandey** and **Achintya Dwivedi**.
 
 <div align="center">
 
-[Portfolio](https://rajatpandey27.vercel.app) · [GitHub](https://github.com/Eclipse27)
+[Portfolio](https://rajatpandey.is-a.dev) · [GitHub](https://github.com/Eclipse27)
 
 </div>
